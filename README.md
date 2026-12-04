@@ -2,6 +2,8 @@
 
 An open source horror game built with Unreal Engine 5.8, inspired by true accounts.
 
+If you enjoy the game or find the code useful, please [star the repository](https://github.com/marginsystems/horror-game-unreal-engine-5): it helps other players and developers find it.
+
 1997. You are five years old, in a children's hospital, playing on the floor
 of a bright ward room with your mother beside you. Then the doctors come in.
 
